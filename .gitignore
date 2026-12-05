@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.deepface/
+*.h5
+*.weights
+*.pb
